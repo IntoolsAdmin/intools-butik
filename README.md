@@ -7,7 +7,7 @@ En digital butik i verklig skala. Den går att besöka med Meta Quest 2 eller p�
 ## I Meta Quest 2
 
 1. Öppna webbläsaren (Browser) i headsetet och skriv in adressen ovan.
-2. Vänta tills butiken har laddats och tryck på **Starta VR**.
+2. Vänta tills knappen **Starta VR** tänds och tryck på den. Medan butiken laddar står det ”Förbereder VR …” på knappen.
 3. Spara sidan som bokmärke. Första gången hämtas flera hundra megabyte, så använd wifi.
 
 | Knapp | Vad den gör |

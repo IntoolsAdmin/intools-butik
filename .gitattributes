@@ -1,0 +1,7 @@
+*.glb binary -delta
+*.bin binary -delta
+*.webp binary -delta
+*.ktx2 binary -delta
+*.hdr binary -delta
+*.js -text
+*.html -text

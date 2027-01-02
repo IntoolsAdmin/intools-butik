@@ -19,7 +19,7 @@ En digital butik i verklig skala. Den går att besöka med Meta Quest 2 eller p�
 | A eller X | Visa mått |
 | B eller Y | Öppna och stäng menyn |
 
-Menyn öppnas också med knappen **Meny** som syns vid vänster hand. Blir du yr? Välj **Så styr du** i menyn och byt till hopp.
+Menyn öppnas också med knappen **Meny** som syns vid vänster hand. Under **Så styr du** kan du byta till hopp om du blir yr, och slå av skarp text om en skylt skulle se konstig ut.
 
 ## På datorn
 
@@ -27,5 +27,5 @@ Gå med **W A S D** och titta med musen. Tryck på **K** för sök och karta. Re
 
 ## Bra att veta
 
-Priserna hämtades från intools.se i slutet av december 2026 och ändras inte av sig själva.
+Priserna hämtades från intools.se i slutet av december 2026 och ändras inte av sig själva. Kläderna med Intools logga är ett förslag och har inget pris.
 Programmen och typsnitten som används står i [LICENSER.txt](LICENSER.txt). Varumärken och produktbilder tillhör sina ägare.

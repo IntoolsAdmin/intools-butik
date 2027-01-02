@@ -21,6 +21,10 @@ En digital butik i verklig skala. Den går att besöka med Meta Quest 2 eller p�
 
 Menyn öppnas också med knappen **Meny** som syns vid vänster hand. Under **Så styr du** kan du byta till hopp om du blir yr, och slå av skarp text om en skylt skulle se konstig ut.
 
+### Visningsläge
+
+När ingen har rört sig på två minuter, eller när headsetet har varit av i ungefär en halv minut, börjar butiken om vid entrén. Den är då redo för nästa besökare. Var det bara en paus väljer man **Fortsätt där du var** på välkomstskylten. I menyn finns också **Ny besökare**, och visningsläget stängs av under **Så styr du**.
+
 ## På datorn
 
 Gå med **W A S D** och titta med musen. Tryck på **K** för sök och karta. Resten av knapparna står under **Hjälp**.
